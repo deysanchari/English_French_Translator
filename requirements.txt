@@ -1,0 +1,9 @@
+transformers
+torch
+gradio
+datasets
+sentencepiece
+sacrebleu
+evaluate
+pandas
+numpy
